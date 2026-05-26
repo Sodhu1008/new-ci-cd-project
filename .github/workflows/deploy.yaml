@@ -28,6 +28,6 @@ jobs:
             docker stop ci-cd-container || true
             docker rm ci-cd-container || true
 
-            docker build -t ci-cd-app .
+            docker build -t ci-cd-project .
 
-            docker run -d -p 5001:5000 --name ci-cd-container ci-cd-app
+            docker run -d -p 5001:5000 --name ci-cd-container ci-cd-project
